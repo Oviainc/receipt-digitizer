@@ -1,3 +1,5 @@
+![Receipt Digitizer](docs/banner.svg)
+
 # Receipt Digitizer — Reçus Numérisés
 
 A photo of a paper receipt from **any store** goes in; a structured,
