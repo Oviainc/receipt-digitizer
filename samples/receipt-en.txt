@@ -1,0 +1,8 @@
+PETRO STATION 4421
+2026/11/12
+REGULAR GAS 42.5L            68.42
+SUBTOTAL                     68.42
+HST                           8.90
+TOTAL                        77.32
+VISA
+THANK YOU
