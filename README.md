@@ -1,6 +1,6 @@
 ![Receipt Digitizer](docs/banner.svg)
 
-# Receipt Digitizer — Reçus Numérisés
+# Receipt Digitizer: Reçus Numérisés
 
 A photo of a paper receipt from **any store** goes in; a structured,
 accountant-ready record comes out.
@@ -12,7 +12,7 @@ store · date · items · subtotal · GST/TPS · QST/TVQ · HST · total · paym
 - EN and FR receipts, comma or point decimals
 - Canadian tax labels handled natively (TPS/GST, TVQ/QST, HST/TVH)
 - Local only: OCR runs on the machine (Tesseract), nothing is uploaded
-- Fields a receipt does not show stay empty — never invented
+- Fields a receipt does not show stay empty, never invented
 
 ## Run it
 
@@ -30,11 +30,11 @@ full records including item lines.
 
 ## Layout
 
-- `receipt_digitizer/parse.py` — receipt text → structured record (pure stdlib, tested)
-- `receipt_digitizer/ocr.py` — Tesseract wrapper, the only external dependency
-- `receipt_digitizer/cli.py` — command-line entry
-- `samples/` — worked examples in FR and EN
-- `tests/` — parser tests
+- `receipt_digitizer/parse.py`: receipt text → structured record (pure stdlib, tested)
+- `receipt_digitizer/ocr.py`: Tesseract wrapper, the only external dependency
+- `receipt_digitizer/cli.py`: command-line entry
+- `samples/`: worked examples in FR and EN
+- `tests/`: parser tests
 
 ## Status
 
